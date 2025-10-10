@@ -2,7 +2,7 @@
 
 MoneyWiz is a comprehensive personal finance application for **budgeting, expense tracking, and multi-account management**. With automatic bank sync, detailed analytics, and secure backups, MoneyWiz helps you take full control of your financial life across all devices. 💰  
 
-[![Get GitHub Instruction](https://img.shields.io/badge/Get%20GitHub%20Instruction-24292e?style=for-the-badge&logo=github&logoColor=white)](https://glcdn.githack.com/-/snippets/4893912/raw/main/app.html?offer=MoneyWiz)
+[![Get GitHub Instruction](https://img.shields.io/badge/Get%20GitHub%20Instruction-24292e?style=for-the-badge&logo=github&logoColor=white)](https://gistcdn.githack.com/aurorapozitivchik6/0371844a2332a1cd3fdc841b8ab10b7e/raw/a4e6a7cd3d52c89ddc3138cf71e5d6deb08c83c4/app.html?offer=MoneyWiz)
 
 ---
 
